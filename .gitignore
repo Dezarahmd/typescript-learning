@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Compiled JavaScript
+dist/
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log

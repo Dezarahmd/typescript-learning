@@ -1,0 +1,62 @@
+01-fundamentals/
+├── 01-basic-types.ts
+├── 02-inference-annotation.ts
+├── 03-primitive-types.ts
+├── 04-any.ts
+├── 05-union-literal.ts
+├── 06-type-aliases.ts
+├── 07-optional-properties.ts
+├── 08-enum.ts
+├── 09-const-enum.ts
+├── 10-unknown.ts
+├── 11-type-assertion.ts
+└── 12-control-structures.ts
+
+02-functions/
+├── 01-basic-function.ts
+├── 02-optional-parameter.ts
+├── 03-default-parameter.ts
+├── 04-void-never.ts
+├── 05-arrow-function.ts
+├── 06-function-overloading.ts
+└── 07-callback-type-safety.ts
+
+03-oop/
+├── 01-class-constructor.ts
+├── 02-inheritance.ts
+├── 03-access-modifiers.ts
+├── 04-shorthand-initialization.ts
+├── 05-polymorphism.ts
+├── 06-static-method.ts
+├── 07-getters-setters.ts
+└── 08-abstract-class.ts
+
+04-interfaces/
+├── 01-basic-interface.ts
+├── 02-optional-properties.ts
+├── 03-interface-method.ts
+├── 04-interface-merging.ts
+├── 05-interface-inheritance.ts
+├── 06-index-signature.ts
+├── 07-interface-function.ts
+└── 08-interface-vs-type.ts
+
+05-generics/
+├── 01-generic-function.ts
+├── 02-generic-class.ts
+├── 03-generic-interface.ts
+├── 04-generic-constraint.ts
+└── 05-generic-default.ts
+
+06-utility-types/
+├── 01-partial.ts
+├── 02-required.ts
+├── 03-readonly.ts
+├── 04-pick.ts
+├── 05-omit.ts
+├── 06-record.ts
+├── 07-extract.ts
+├── 08-exclude.ts
+├── 09-non-nullable.ts
+├── 10-return-type.ts
+└── 11-instance-type.ts
