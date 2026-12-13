@@ -60,3 +60,9 @@
 ├── 09-non-nullable.ts
 ├── 10-return-type.ts
 └── 11-instance-type.ts
+
+Apa yang aku pelajari typescript day 1:
+01-basic-types.ts
+02-inference-annotation.ts
+03-primitive-types.ts
+04-any.ts
