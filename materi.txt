@@ -66,3 +66,7 @@ Apa yang aku pelajari typescript day 1:
 02-inference-annotation.ts
 03-primitive-types.ts
 04-any.ts
+
+Apa yang aku pelajari typescript day 2:
+05-union-literal.ts
+06-type-aliases.ts
