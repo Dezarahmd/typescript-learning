@@ -70,3 +70,6 @@ Apa yang aku pelajari typescript day 1:
 Apa yang aku pelajari typescript day 2:
 05-union-literal.ts
 06-type-aliases.ts
+
+Apa yang aku pelajari typescript day 3:
+08-enum.ts
