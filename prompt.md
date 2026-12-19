@@ -3,6 +3,14 @@
 Gua baru belajar TypeScript (tanpa TSX/React).
 
 MATERI BARU:
+Apa yang aku pelajari typescript day 3:
+08-enum.ts
+09-const-enum.ts
+10-unknown.ts
+11-type-assertion.ts
+12-control-structures.ts
+
+MATERI LAMA (sudah dikuasai):
 Apa yang aku pelajari typescript day 1:
 01-basic-types.ts
 02-inference-annotation.ts
@@ -12,9 +20,6 @@ Apa yang aku pelajari typescript day 1:
 Apa yang aku pelajari typescript day 2:
 05-union-literal.ts
 06-type-aliases.ts
-
-MATERI LAMA (sudah dikuasai):
-gua sudah mempelajari javascript sebelumnya, dan materi diatas adalah materi yang baru banget saya pelajari.
 
 KONSEP YANG DILARANG:
 Semua konsep di luar MATERI BARU dan MATERI LAMA. Kalau sebuah tantangan
