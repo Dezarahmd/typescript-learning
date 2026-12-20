@@ -76,15 +76,34 @@ if (dataParkirIsValid === true) {
     totalBayar = tarifDasar - diskon + denda
 }
 
-console.log("       STRUK PEMBAYARAN PARKIR     ")
-console.log(`Nomor Polisi       : ${dataParkir1.nopol}`)
-console.log(`Jenis Kendaraan    : ${dataParkir1.jenisKendaraan}`)
-console.log(`Durasi Parkir      : ${dataParkir1.durasiParkir}`)
-console.log(`Jenis Pelanggan    : ${dataParkir1.jenisPelanggan}`)
-console.log(`Kondisi Tiket      : ${dataParkir1.kondisiTiket}`)
-console.log('-----------------------------------')
-console.log(`Tarif Dasar        : ${tarifDasar}`)
-console.log(`Diskon             : ${diskon}`)
-console.log(`Denda              : ${denda}`)
-console.log('-----------------------------------')
-console.log(`Total Pembayaran   : ${totalBayar}`)
+let namaKendaraan : string = ""
+
+switch (dataParkir1.jenisKendaraan) {
+    case Tarif.Motor:
+        namaKendaraan = "Motor"
+        break
+    
+    case Tarif.Mobil:
+        namaKendaraan = "Mobil"
+        break
+    
+    case Tarif.Truk:
+        namaKendaraan = "Truk"
+        break
+}
+
+if (dataParkirIsValid === true) {
+    console.log("       STRUK PEMBAYARAN PARKIR     ")
+    console.log(`Nomor Polisi       : ${dataParkir1.nopol}`)
+    console.log(`Jenis Kendaraan    : ${namaKendaraan}`)
+    console.log(`Durasi Parkir      : ${dataParkir1.durasiParkir}`)
+    console.log(`Jenis Pelanggan    : ${dataParkir1.jenisPelanggan}`)
+    console.log(`Kondisi Tiket      : ${dataParkir1.kondisiTiket}`)
+    console.log('-----------------------------------')
+    console.log(`Tarif Dasar        : ${tarifDasar}`)
+    console.log(`Diskon             : ${diskon}`)
+    console.log(`Denda              : ${denda}`)
+    console.log('-----------------------------------')
+    console.log(`Total Pembayaran   : ${totalBayar}`)
+}
+
