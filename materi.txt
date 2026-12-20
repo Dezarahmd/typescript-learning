@@ -77,3 +77,7 @@ Apa yang aku pelajari typescript day 3:
 10-unknown.ts
 11-type-assertion.ts
 12-control-structures.ts
+
+Apa yang aku pelajari typescript day:
+01-basic-function.ts
+02-optional-parameter.ts
