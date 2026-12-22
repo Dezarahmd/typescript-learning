@@ -3,12 +3,13 @@
 Gua baru belajar TypeScript (tanpa TSX/React).
 
 MATERI BARU:
-Apa yang aku pelajari typescript day 3:
-08-enum.ts
-09-const-enum.ts
-10-unknown.ts
-11-type-assertion.ts
-12-control-structures.ts
+01-basic-function.ts
+02-optional-parameter.ts
+03-default-parameter.ts
+04-void-never.ts
+05-arrow-function.ts
+06-function-overloading.ts
+07-callback-type-safety.ts
 
 MATERI LAMA (sudah dikuasai):
 Apa yang aku pelajari typescript day 1:
@@ -20,6 +21,13 @@ Apa yang aku pelajari typescript day 1:
 Apa yang aku pelajari typescript day 2:
 05-union-literal.ts
 06-type-aliases.ts
+
+Apa yang aku pelajari typescript day 3:
+08-enum.ts
+09-const-enum.ts
+10-unknown.ts
+11-type-assertion.ts
+12-control-structures.ts
 
 KONSEP YANG DILARANG:
 Semua konsep di luar MATERI BARU dan MATERI LAMA. Kalau sebuah tantangan

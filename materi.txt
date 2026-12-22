@@ -81,3 +81,8 @@ Apa yang aku pelajari typescript day 3:
 Apa yang aku pelajari typescript day:
 01-basic-function.ts
 02-optional-parameter.ts
+03-default-parameter.ts
+04-void-never.ts
+05-arrow-function.ts
+06-function-overloading.ts
+07-callback-type-safety.ts
