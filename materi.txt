@@ -78,7 +78,7 @@ Apa yang aku pelajari typescript day 3:
 11-type-assertion.ts
 12-control-structures.ts
 
-Apa yang aku pelajari typescript day:
+Apa yang aku pelajari typescript day 4:
 01-basic-function.ts
 02-optional-parameter.ts
 03-default-parameter.ts
@@ -86,3 +86,7 @@ Apa yang aku pelajari typescript day:
 05-arrow-function.ts
 06-function-overloading.ts
 07-callback-type-safety.ts
+
+
+Apa yang aku pelajari typescript day 5:
+01-class-constructor.ts
