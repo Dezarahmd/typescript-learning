@@ -90,3 +90,10 @@ Apa yang aku pelajari typescript day 4:
 
 Apa yang aku pelajari typescript day 5:
 01-class-constructor.ts
+02-inheritance.ts
+03-access-modifiers.ts
+04-shorthand-initialization.ts
+05-polymorphism.ts
+06-static-method.ts
+07-getters-setters.ts
+08-abstract-class.ts
