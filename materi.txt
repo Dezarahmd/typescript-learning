@@ -97,3 +97,7 @@ Apa yang aku pelajari typescript day 5:
 06-static-method.ts
 07-getters-setters.ts
 08-abstract-class.ts
+
+Apa yang aku pelajari typescript day 6:
+01-basic-interface.ts
+02-optional-properties.ts
