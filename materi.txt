@@ -101,3 +101,8 @@ Apa yang aku pelajari typescript day 5:
 Apa yang aku pelajari typescript day 6:
 01-basic-interface.ts
 02-optional-properties.ts
+03-interface-method.ts
+04-interface-merging.ts
+05-interface-inheritance.ts
+06-index-signature.ts
+07-interface-function.ts

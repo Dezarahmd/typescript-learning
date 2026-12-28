@@ -3,13 +3,14 @@
 Gua baru belajar TypeScript (tanpa TSX/React).
 
 MATERI BARU:
-01-basic-function.ts
-02-optional-parameter.ts
-03-default-parameter.ts
-04-void-never.ts
-05-arrow-function.ts
-06-function-overloading.ts
-07-callback-type-safety.ts
+Apa yang aku pelajari typescript day 6:
+01-basic-interface.ts
+02-optional-properties.ts
+03-interface-method.ts
+04-interface-merging.ts
+05-interface-inheritance.ts
+06-index-signature.ts
+07-interface-function.ts
 
 MATERI LAMA (sudah dikuasai):
 Apa yang aku pelajari typescript day 1:
@@ -28,6 +29,26 @@ Apa yang aku pelajari typescript day 3:
 10-unknown.ts
 11-type-assertion.ts
 12-control-structures.ts
+
+Apa yang aku pelajari typescript day 4:
+01-basic-function.ts
+02-optional-parameter.ts
+03-default-parameter.ts
+04-void-never.ts
+05-arrow-function.ts
+06-function-overloading.ts
+07-callback-type-safety.ts
+
+
+Apa yang aku pelajari typescript day 5:
+01-class-constructor.ts
+02-inheritance.ts
+03-access-modifiers.ts
+04-shorthand-initialization.ts
+05-polymorphism.ts
+06-static-method.ts
+07-getters-setters.ts
+08-abstract-class.ts
 
 KONSEP YANG DILARANG:
 Semua konsep di luar MATERI BARU dan MATERI LAMA. Kalau sebuah tantangan
