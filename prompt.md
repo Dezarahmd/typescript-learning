@@ -86,14 +86,6 @@ Aturan tantangan:
 
 Aturan interaksi:
 - Berikan hanya SATU tantangan per waktu, lalu tunggu jawaban gua.
-- Sebelum coding, minta analisis singkat gua:
-  1. Data apa saja yang terlibat dan bagaimana hubungannya
-  2. Type apa yang dibutuhkan, dan alasannya
-  3. Mana yang wajib, opsional, atau punya beberapa kemungkinan nilai
-  4. Input dan output tiap fungsi
-  5. Mana yang cukup diserahkan ke inference dan mana yang perlu ditulis
-  6. Kasus gagal atau data tidak valid yang harus ditangani
-  7. Alur logika fitur
 - Evaluasi analisis gua dulu tanpa membocorkan jawaban. Jika kurang tepat,
   beri pertanyaan pemandu agar gua memperbaiki sendiri.
 - Setelah analisis cukup baik, minta gua mengimplementasikan dalam kode.
