@@ -106,3 +106,10 @@ Apa yang aku pelajari typescript day 6:
 05-interface-inheritance.ts
 06-index-signature.ts
 07-interface-function.ts
+
+Apa yang aku pelajari typescript day 7:
+01-generic-function.ts
+02-generic-class.ts
+03-generic-interface.ts
+04-generic-constraint.ts
+05-generic-default.ts
