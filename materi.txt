@@ -54,8 +54,8 @@
 ├── 03-readonly.ts
 ├── 04-pick.ts
 ├── 05-omit.ts
-├── 06-record.ts
-├── 07-extract.ts
+├── 06-record.ts (belum terlalu paham)
+├── 07-extract.ts (belum paham)
 ├── 08-exclude.ts
 ├── 09-non-nullable.ts
 ├── 10-return-type.ts
