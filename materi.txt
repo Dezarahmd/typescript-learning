@@ -113,3 +113,16 @@ Apa yang aku pelajari typescript day 7:
 03-generic-interface.ts
 04-generic-constraint.ts
 05-generic-default.ts
+
+Apa yang aku pelajari typescript day 8:
+01-partial.ts
+02-required.ts
+03-readonly.ts
+04-pick.ts
+05-omit.ts
+06-record.ts (belum terlalu paham)
+07-extract.ts (belum paham)
+08-exclude.ts
+09-non-nullable.ts
+10-return-type.ts
+11-instance-type.ts
